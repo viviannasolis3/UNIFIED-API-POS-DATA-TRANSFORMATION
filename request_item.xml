@@ -1,0 +1,1 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tns="http://localhost:5000/service"><soapenv:Header/><soapenv:Body><tns:request_item><tns:item_id>5</tns:item_id><tns:qty_requested>2</tns:qty_requested><tns:currency_req>USD</tns:currency_req></tns:request_item></soapenv:Body></soapenv:Envelope>

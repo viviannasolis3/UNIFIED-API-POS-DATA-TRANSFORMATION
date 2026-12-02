@@ -1,0 +1,1 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tns="http://localhost:5000/service"><soapenv:Header/><soapenv:Body><tns:list_items/></soapenv:Body></soapenv:Envelope>
